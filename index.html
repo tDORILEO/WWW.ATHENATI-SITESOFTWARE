@@ -3,59 +3,180 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A Athena TI desenvolve sites, sistemas, integrações e automações para as necessidades do seu negócio.">
-  <meta name="theme-color" content="#080e1b">
-  <title>Athena TI | Software, sites e automação</title>
-  <style>
-    :root{color-scheme:dark;--bg:#080e1b;--surface:#101a2b;--muted:#a9b8cc;--white:#f5f8ff;--blue:#75aaff;--line:#25354d;--green:#25d366}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}img{display:block;max-width:100%}:focus-visible{outline:3px solid #8fbaff;outline-offset:4px}.container{width:min(1160px,calc(100% - 48px));margin:auto}.skip{position:absolute;top:-100px;left:16px;background:white;color:#080e1b;padding:10px;z-index:100}.skip:focus{top:10px}
-    header{position:sticky;top:0;z-index:20;background:rgba(8,14,27,.92);border-bottom:1px solid rgba(137,163,199,.14);backdrop-filter:blur(16px)}.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:800;letter-spacing:.04em;line-height:1.1}.brand img{width:42px;height:42px;object-fit:cover;border-radius:9px}.brand small{display:block;color:#98a9c2;font-size:10px;letter-spacing:.2em;margin-top:4px}.nav-links{display:flex;align-items:center;gap:32px;color:#c4d0df;font-size:14px}.nav-links a:hover,.footer-links a:hover{color:#fff}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:51px;padding:12px 21px;border:1px solid transparent;border-radius:8px;background:#d5e6ff;color:#091323;font-weight:750;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#fff}.button.outline{color:#e5efff;border-color:#415571;background:transparent}.button.outline:hover{background:#17263c}.nav-button{min-height:42px;font-size:14px}.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;color:white;padding:8px 12px}.mobile-menu[hidden]{display:none}.mobile-menu{padding:0 0 20px}.mobile-menu a{display:block;padding:10px 0;color:#d1deed}
-    .hero{overflow:hidden;position:relative;padding:100px 0 90px;background:radial-gradient(ellipse at 85% 15%,#173b68 0,transparent 38%),linear-gradient(145deg,#0c1729,#080e1b 68%)}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:60px 60px;mask-image:linear-gradient(90deg,transparent 25%,#000)}.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:65px}.eyebrow{color:#8bbaff;font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:28px;height:2px;background:#6ba7ff;vertical-align:middle;margin-right:10px}.hero h1{font-size:clamp(43px,5.7vw,72px);line-height:1.08;letter-spacing:-.055em;margin:24px 0}.hero h1 span{color:#8ab9ff}.lead{font-size:18px;color:#b3c2d6;max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.hero-note{margin-top:35px;color:#8da1bc;font-size:13px}.hero-note span{color:#82b4ff;margin-right:8px}.visual{position:relative;padding:26px;border:1px solid #496381;border-radius:18px;background:linear-gradient(145deg,#1d304b,#101b2c);box-shadow:0 35px 90px #0008}.visual-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:21px;border-bottom:1px solid #40516a;color:#acbdd3;font-size:12px}.dots{display:flex;gap:6px}.dots i{width:7px;height:7px;background:#6c809c;border-radius:50%}.visual-body{padding:30px 4px 4px}.visual-label{color:#81b4ff;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.visual h2{font-size:26px;line-height:1.2;margin:12px 0 24px;letter-spacing:-.03em}.visual-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.visual-card{background:#0b1626;border:1px solid #2d4059;border-radius:10px;padding:18px;min-height:115px}.visual-card b{display:block;font-size:14px;margin-top:12px}.visual-card span{color:#9eafc5;font-size:12px}.visual-icon{color:#8ebcff;font-size:21px;line-height:1}.visual-bottom{display:flex;justify-content:space-between;gap:10px;margin-top:18px;color:#9fb2cb;font-size:12px}.visual-bottom strong{color:#9fc3f9}
-    section{padding:100px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-heading h2,.process-copy h2,.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.15;letter-spacing:-.045em;margin:14px 0 0}.section-heading p{max-width:400px;margin:0;color:var(--muted)}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{padding:28px;background:linear-gradient(150deg,#132037,#0e1828);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;min-height:255px}.service-number{color:#79a9ef;font-size:12px;letter-spacing:.1em}.service h3{font-size:21px;margin:28px 0 9px}.service p{color:var(--muted);font-size:15px;margin:0 0 25px}.text-link{color:#a5c8ff;font-weight:700;font-size:14px;margin-top:auto;align-self:flex-start}.text-link:hover{color:#fff}.band{background:#101a2a;border-block:1px solid #25344b}.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.process-copy p{color:var(--muted);max-width:450px}.steps{display:grid;gap:0}.step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #2a3a50}.step:first-child{padding-top:0}.step span{color:#80b0fa;font-weight:700}.step h3{margin:0 0 5px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px}.contact{padding:90px 0}.contact-box{padding:55px;border:1px solid #385578;border-radius:16px;background:radial-gradient(ellipse at 100% 0,#1c426c,transparent 55%),#111e31;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact p{color:#bbc9dc;max-width:530px;margin-bottom:0}.contact .button{white-space:nowrap}footer{border-top:1px solid #202f43;padding:35px 0;color:#91a2b8;font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-links{display:flex;gap:22px}.whatsapp{position:fixed;z-index:19;right:22px;bottom:22px;width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:#20bd5a;box-shadow:0 8px 26px #0008;color:white}.whatsapp svg{width:27px;height:27px}
-    dialog{width:min(500px,calc(100% - 32px));padding:0;border:1px solid #405571;border-radius:14px;background:#101c2d;color:white;box-shadow:0 30px 90px #000b}dialog::backdrop{background:#020711d9}dialog form{padding:28px}dialog h2{margin:0;font-size:24px}dialog p{color:#adbed2;font-size:14px;margin:6px 0 22px}.field{display:block;margin:16px 0;color:#d6e2f1;font-size:13px;font-weight:700}.field input,.field select,.field textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #425672;border-radius:7px;background:#0a1423;color:#fff}.dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}.dialog-actions button{font-size:14px}.dialog-actions .outline{min-height:48px}
-    @media(max-width:850px){.nav-links,.nav-button{display:none}.menu-toggle{display:block}.hero{padding:70px 0}.hero-grid,.process-grid{grid-template-columns:1fr;gap:42px}.visual{max-width:600px}.services{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}@media(max-width:550px){.container{width:min(100% - 32px,1160px)}.hero h1{font-size:42px}.hero{padding:62px 0}.visual{padding:18px}.visual-card{padding:14px}.section-heading{display:block}.section-heading p{margin-top:16px}.services{grid-template-columns:1fr}.service{min-height:0}.service h3{margin-top:22px}section{padding:72px 0}.contact-box{padding:30px}.footer-inner{align-items:flex-start;flex-direction:column}.actions .button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-  </style>
+  <meta name="description" content="Athena TI cria automações, sistemas e soluções de dados para transformar processos manuais em operações mais simples.">
+  <meta name="theme-color" content="#07111f">
+  <title>Athena TI | Automação, dados e sistemas úteis</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#inicio" aria-label="Athena TI, início"><img src="AZUL.jpeg" alt=""><span>ATHENA TI<small>SOFTWARE</small></span></a>
-    <nav class="nav-links" aria-label="Navegação principal"><a href="#servicos">Soluções</a><a href="#processo">Como trabalhamos</a><a href="#contato">Contato</a></nav>
-    <a class="button nav-button" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">☰</button>
-  </div>
-  <nav class="container mobile-menu" id="mobileMenu" aria-label="Navegação móvel" hidden><a href="#servicos">Soluções</a><a href="#processo">Como trabalhamos</a><a href="#contato">Contato</a></nav>
-</header>
-<main id="conteudo">
-  <div class="hero" id="inicio"><div class="container hero-grid">
-    <div><div class="eyebrow">Tecnologia para o seu negócio</div><h1>Ideias que viram <span>soluções digitais.</span></h1><p class="lead">Criamos sites, sistemas e automações para ajudar sua empresa a trabalhar melhor, se conectar com clientes e tirar projetos do papel.</p><div class="actions"><button class="button" type="button" data-interest="Software sob medida">Conte sobre seu projeto <span aria-hidden="true">↗</span></button><a class="button outline" href="#servicos">Conheça nossas soluções <span aria-hidden="true">↓</span></a></div><p class="hero-note"><span>✦</span> Tecnologia pensada para as necessidades da sua empresa.</p></div>
-    <div class="visual" aria-label="Exemplos de soluções digitais oferecidas pela Athena TI"><div class="visual-top"><span>ATHENA TI / SOLUÇÕES DIGITAIS</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="visual-body"><span class="visual-label">Da ideia à solução</span><h2>O próximo passo do seu negócio começa aqui.</h2><div class="visual-row"><div class="visual-card"><div class="visual-icon" aria-hidden="true">⌘</div><b>Software</b><span>Sistemas sob medida</span></div><div class="visual-card"><div class="visual-icon" aria-hidden="true">↗</div><b>Sites</b><span>Presença digital</span></div><div class="visual-card"><div class="visual-icon" aria-hidden="true">⚡</div><b>Automação</b><span>Processos mais ágeis</span></div><div class="visual-card"><div class="visual-icon" aria-hidden="true">⌁</div><b>Integrações</b><span>Dados conectados</span></div></div><div class="visual-bottom"><span>Seu desafio, nossa tecnologia.</span><strong>ATHENA TI ↗</strong></div></div></div>
-  </div></div>
-  <section id="servicos"><div class="container"><div class="section-heading"><div><div class="eyebrow">O que fazemos</div><h2>Soluções para cada<br>etapa do seu negócio.</h2></div><p>Do primeiro site à evolução dos seus processos, desenvolvemos tecnologia de acordo com seus objetivos.</p></div>
-    <div class="services">
-      <article class="service"><span class="service-number">01 / SOFTWARE</span><h3>Sistemas sob medida</h3><p>Aplicações web e ferramentas internas desenhadas para atender às necessidades da sua operação.</p><button class="text-link" type="button" data-interest="Software sob medida" style="background:none;border:0;padding:0">Conversar sobre software ↗</button></article>
-      <article class="service"><span class="service-number">02 / WEB</span><h3>Sites e landing pages</h3><p>Sites institucionais e páginas de campanha para apresentar sua empresa e conectar você aos seus clientes.</p><button class="text-link" type="button" data-interest="Site ou landing page" style="background:none;border:0;padding:0">Conversar sobre um site ↗</button></article>
-      <article class="service"><span class="service-number">03 / AUTOMAÇÃO</span><h3>Processos mais simples</h3><p>Automatização de tarefas e fluxos de atendimento para reduzir o trabalho repetitivo da sua equipe.</p><button class="text-link" type="button" data-interest="Automação" style="background:none;border:0;padding:0">Conversar sobre automação ↗</button></article>
-      <article class="service"><span class="service-number">04 / INTEGRAÇÕES</span><h3>Sistemas conectados</h3><p>Integrações entre plataformas e APIs para facilitar a troca de informações entre suas ferramentas.</p><button class="text-link" type="button" data-interest="Integração de sistemas" style="background:none;border:0;padding:0">Conversar sobre integração ↗</button></article>
-      <article class="service"><span class="service-number">05 / DADOS</span><h3>Informação que ajuda</h3><p>Painéis e ferramentas para organizar dados e acompanhar informações importantes para seu negócio.</p><button class="text-link" type="button" data-interest="Painéis e dados" style="background:none;border:0;padding:0">Conversar sobre dados ↗</button></article>
-      <article class="service"><span class="service-number">06 / EVOLUÇÃO</span><h3>Seu próximo projeto</h3><p>Tem uma ideia ou um desafio diferente? Vamos entender o que você precisa e encontrar um caminho.</p><button class="text-link" type="button" data-interest="Outro projeto" style="background:none;border:0;padding:0">Conte sua ideia ↗</button></article>
-    </div></div></section>
-  <section class="band" id="processo"><div class="container process-grid"><div class="process-copy"><div class="eyebrow">Como trabalhamos</div><h2>Uma boa solução começa com uma boa conversa.</h2><p>Cada negócio tem seus próprios desafios. Por isso, partimos das suas necessidades para construir um caminho adequado ao seu projeto.</p></div><div class="steps"><div class="step"><span>01</span><div><h3>Entendemos seu desafio</h3><p>Conversamos sobre sua ideia, seus objetivos e o que sua empresa precisa.</p></div></div><div class="step"><span>02</span><div><h3>Planejamos a solução</h3><p>Definimos o escopo e a abordagem que fazem sentido para o projeto.</p></div></div><div class="step"><span>03</span><div><h3>Desenvolvemos juntos</h3><p>Transformamos o planejamento em uma solução digital para seu negócio.</p></div></div></div></div></section>
-  <section class="contact" id="contato"><div class="container"><div class="contact-box"><div><div class="eyebrow">Vamos construir juntos</div><h2>Seu projeto merece<br>sair do papel.</h2><p>Conte o que você precisa. Vamos conversar sobre como a tecnologia pode ajudar sua empresa.</p></div><button class="button" type="button" data-interest="Outro projeto">Falar sobre meu projeto <span aria-hidden="true">↗</span></button></div></div></section>
-</main>
-<footer><div class="container footer-inner"><div>© 2026 Athena TI Software. Todos os direitos reservados.</div><div class="footer-links"><a href="#servicos">Soluções</a><a href="#contato">Contato</a></div></div></footer>
-<a class="whatsapp" href="https://wa.me/5565981294974" aria-label="Falar com a Athena TI pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163A11.86 11.86 0 0 1 .157 11.89C.16 5.335 5.495 0 12.05 0 18.61 0 23.94 5.335 23.94 11.89c0 6.557-5.335 11.892-11.89 11.892-1.99 0-3.95-.5-5.688-1.448L.057 24zm6.597-3.807a9.8 9.8 0 0 0 5.392 1.592c5.448 0 9.886-4.434 9.889-9.885a9.9 9.9 0 0 0-9.881-9.892c-5.452 0-9.887 4.434-9.889 9.884a9.8 9.8 0 0 0 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347s-1.758-.868-2.031-.967-.47-.149-.669.149c-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521s.2-.296.3-.495c.099-.198.05-.372-.025-.521s-.669-1.611-.916-2.206c-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
-<dialog id="contactDialog" aria-labelledby="dialogTitle"><form id="contactForm"><h2 id="dialogTitle">Conte sobre seu projeto</h2><p>Preencha os dados para iniciar uma conversa pelo WhatsApp.</p><label class="field" for="name">Seu nome<input id="name" name="name" type="text" autocomplete="name" required></label><label class="field" for="interest">Como podemos ajudar?<select id="interest" name="interest"><option>Software sob medida</option><option>Site ou landing page</option><option>Automação</option><option>Integração de sistemas</option><option>Painéis e dados</option><option>Outro projeto</option></select></label><label class="field" for="message">Conte um pouco sobre sua ideia (opcional)<textarea id="message" name="message" rows="3"></textarea></label><div class="dialog-actions"><button class="button outline" type="button" id="closeDialog">Fechar</button><button class="button" type="submit">Abrir WhatsApp ↗</button></div></form></dialog>
-<script>
-  const menuToggle = document.getElementById('menuToggle');
-  const menu = document.getElementById('mobileMenu');
-  menuToggle.addEventListener('click', () => { const open = menu.hidden; menu.hidden = !open; menuToggle.setAttribute('aria-expanded', String(open)); menuToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu'); });
-  menu.addEventListener('click', event => { if (event.target.closest('a')) { menu.hidden = true; menuToggle.setAttribute('aria-expanded', 'false'); menuToggle.setAttribute('aria-label', 'Abrir menu'); } });
-  const dialog = document.getElementById('contactDialog');
-  document.querySelectorAll('[data-interest]').forEach(button => button.addEventListener('click', () => { document.getElementById('interest').value = button.dataset.interest; dialog.showModal(); document.getElementById('name').focus(); }));
-  document.getElementById('closeDialog').addEventListener('click', () => dialog.close());
-  document.getElementById('contactForm').addEventListener('submit', event => { event.preventDefault(); const name = document.getElementById('name').value.trim(); if (!name) { document.getElementById('name').focus(); return; } const interest = document.getElementById('interest').value; const message = document.getElementById('message').value.trim(); const text = `Olá, Athena TI! Me chamo ${name}.\nTenho interesse em: ${interest}.${message ? '\n\n' + message : ''}`; window.open(`https://wa.me/5565981294974?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer'); dialog.close(); });
-</script>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Athena TI, início">
+        <img src="AZUL.jpeg" alt="" width="44" height="44">
+        <span><strong>Athena TI</strong><small>Sistemas que resolvem</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#metodo">Método</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <button class="button button-small header-cta" type="button" data-interest="Quero melhorar um processo">Falar sobre um projeto</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="container mobile-menu" id="mobileMenu" aria-label="Navegação móvel" hidden>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#metodo">Método</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Automação · Dados · Sistemas</p>
+          <h1>Transformo processos manuais em <em>sistemas que trabalham por você.</em></h1>
+          <p class="hero-lead">A Athena TI desenvolve automações, aplicações e soluções de dados para organizar operações, conectar informações e reduzir tarefas repetitivas.</p>
+          <div class="hero-actions">
+            <button class="button" type="button" data-interest="Quero melhorar um processo">Explicar meu desafio</button>
+            <a class="text-link" href="#especialidades">Ver como posso ajudar</a>
+          </div>
+          <p class="availability"><span aria-hidden="true"></span> Projetos desenvolvidos com contato direto do início à entrega.</p>
+        </div>
+
+        <div class="system-map" aria-label="Fluxo: processo manual, lógica e automação, resultado organizado">
+          <div class="map-header"><span>MAPA DE SOLUÇÃO</span><span>ATHENA / 01</span></div>
+          <div class="map-stage map-input">
+            <span class="stage-code">ENTRADA</span>
+            <strong>Processo manual</strong>
+            <small>Planilhas · arquivos · tarefas repetitivas</small>
+          </div>
+          <div class="map-connector" aria-hidden="true"><span></span></div>
+          <div class="map-stage map-core">
+            <span class="stage-code">LÓGICA</span>
+            <strong>Dados + automação</strong>
+            <div class="code-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+          <div class="map-connector" aria-hidden="true"><span></span></div>
+          <div class="map-stage map-output">
+            <span class="stage-code">RESULTADO</span>
+            <strong>Operação organizada</strong>
+            <small>Mais clareza para trabalhar e decidir</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise" id="especialidades">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="kicker">Especialidades</p><h2>Tecnologia aplicada ao que hoje toma tempo demais.</h2></div>
+          <p>Não começo pela ferramenta. Primeiro entendo onde o trabalho trava; depois desenho uma solução que faça sentido para a rotina.</p>
+        </div>
+
+        <div class="expertise-list">
+          <article class="expertise-item">
+            <div class="expertise-index">A</div>
+            <div><p class="expertise-label">Menos repetição</p><h3>Automação de processos</h3></div>
+            <p>Rotinas para processar arquivos, organizar informações e executar tarefas que consomem tempo quando feitas à mão.</p>
+            <button class="text-button" type="button" data-interest="Automação de processos">Conversar sobre automação</button>
+          </article>
+          <article class="expertise-item">
+            <div class="expertise-index">B</div>
+            <div><p class="expertise-label">Ferramentas que se conectam</p><h3>Sistemas e integrações</h3></div>
+            <p>Aplicações web, APIs e ferramentas internas construídas em torno do processo real, sem etapas desnecessárias.</p>
+            <button class="text-button" type="button" data-interest="Sistemas e integrações">Conversar sobre sistemas</button>
+          </article>
+          <article class="expertise-item">
+            <div class="expertise-index">C</div>
+            <div><p class="expertise-label">Informação utilizável</p><h3>Dados e dashboards</h3></div>
+            <p>Consultas, indicadores e visualizações que transformam dados espalhados em uma visão mais clara da operação.</p>
+            <button class="text-button" type="button" data-interest="Dados e dashboards">Conversar sobre dados</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="metodo">
+      <div class="container method-grid">
+        <div class="method-heading">
+          <p class="kicker">Método</p>
+          <h2>Antes do código, vem o entendimento.</h2>
+          <p>Uma solução útil nasce de perguntas certas sobre o processo, os dados e quem vai usar o sistema.</p>
+        </div>
+        <ol class="method-steps">
+          <li><span>01</span><div><h3>Entender o processo</h3><p>Mapeio o que acontece hoje, onde estão os gargalos e o que realmente precisa mudar.</p></div></li>
+          <li><span>02</span><div><h3>Organizar os dados</h3><p>Identifico entradas, regras e informações necessárias para a solução funcionar com clareza.</p></div></li>
+          <li><span>03</span><div><h3>Automatizar a lógica</h3><p>Transformo decisões repetitivas e tarefas manuais em um fluxo confiável.</p></div></li>
+          <li><span>04</span><div><h3>Criar a interface</h3><p>Entrego uma experiência direta para que a tecnologia seja simples de usar no dia a dia.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="container about-grid">
+        <div class="about-mark" aria-hidden="true">
+          <img src="AZUL.jpeg" alt="" width="170" height="170">
+          <span>TD</span>
+        </div>
+        <div class="about-copy">
+          <p class="kicker">Quem está por trás</p>
+          <h2>Sou Tauan Dorileo.</h2>
+          <p class="about-lead">Estudante de Ciência da Computação e desenvolvedor da Athena TI.</p>
+          <p>Meus projetos geralmente começam quando encontro um processo muito manual e penso: dá para organizar, automatizar e transformar isso em um sistema útil. Trabalho principalmente com Python, dados, APIs, bancos de dados e aplicações web.</p>
+          <div class="profile-links">
+            <a href="https://github.com/tDORILEO" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/tauan-dorileo-a69256241/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <blockquote>“Não é sobre adicionar tecnologia. É sobre retirar atrito do trabalho.”</blockquote>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container contact-inner">
+        <div>
+          <p class="kicker">Próximo passo</p>
+          <h2>Qual processo você gostaria de tornar mais simples?</h2>
+        </div>
+        <div class="contact-action">
+          <p>Explique o que hoje é manual, demorado ou difícil de acompanhar. Eu respondo pelo WhatsApp para entendermos se a Athena TI pode ajudar.</p>
+          <button class="button button-light" type="button" data-interest="Quero melhorar um processo">Contar sobre o processo</button>
+          <a class="contact-fallback" href="https://wa.me/5565981294974" target="_blank" rel="noopener noreferrer">Ou abrir o WhatsApp diretamente</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><strong>Athena TI</strong><span>Automação, dados e sistemas úteis.</span></div>
+      <div class="footer-links"><a href="#inicio">Voltar ao início</a><a href="https://github.com/tDORILEO" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/tauan-dorileo-a69256241/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      <small>© 2026 Tauan Dorileo. Athena TI Software.</small>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/5565981294974" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Athena TI pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163A11.86 11.86 0 0 1 .157 11.89C.16 5.335 5.495 0 12.05 0 18.61 0 23.94 5.335 23.94 11.89c0 6.557-5.335 11.892-11.89 11.892-1.99 0-3.95-.5-5.688-1.448L.057 24zm6.597-3.807a9.8 9.8 0 0 0 5.392 1.592c5.448 0 9.886-4.434 9.889-9.885a9.9 9.9 0 0 0-9.881-9.892c-5.452 0-9.887 4.434-9.889 9.884a9.8 9.8 0 0 0 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347s-1.758-.868-2.031-.967-.47-.149-.669.149c-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521s.2-.296.3-.495c.099-.198.05-.372-.025-.521s-.669-1.611-.916-2.206c-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <dialog id="contactDialog" aria-labelledby="dialogTitle">
+    <form id="contactForm">
+      <div class="dialog-heading"><p class="kicker">Iniciar conversa</p><h2 id="dialogTitle">Conte o que você quer simplificar.</h2><p>Estas informações serão usadas apenas para preparar uma mensagem no WhatsApp.</p></div>
+      <label class="field" for="name">Seu nome<input id="name" name="name" type="text" autocomplete="name" required></label>
+      <label class="field" for="interest">Assunto<select id="interest" name="interest"><option>Quero melhorar um processo</option><option>Automação de processos</option><option>Sistemas e integrações</option><option>Dados e dashboards</option></select></label>
+      <label class="field" for="message">Como funciona hoje?<textarea id="message" name="message" rows="4" placeholder="Conte brevemente o que é feito de forma manual ou o que precisa melhorar."></textarea></label>
+      <div class="dialog-actions"><button class="button button-quiet" type="button" id="closeDialog">Fechar</button><button class="button" type="submit">Continuar no WhatsApp</button></div>
+    </form>
+  </dialog>
+  <script type="module" src="site.js"></script>
 </body>
 </html>
