@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Athena TI | Fábrica de Software & Web Design</title>
+    <meta name="description" content="A Athena TI desenvolve sites, sistemas e automações para empresas. Conheça nossas soluções e solicite um orçamento.">
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -46,7 +47,12 @@
         }
     </script>
     <style>
-        html { scroll-behavior: smooth; }
+        html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+        :focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
         .glass-card {
             background: rgba(15, 23, 42, 0.6);
             backdrop-filter: blur(10px);
@@ -67,7 +73,7 @@
 </head>
 <body class="bg-slate-950 text-slate-300 antialiased font-sans overflow-x-hidden selection:bg-athena-blue selection:text-white">
 
-    <a href="https://wa.me/556581294974" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-green-600 hover:bg-green-500 text-white rounded-full shadow-lg shadow-green-900/50 transition-all hover:scale-110 group">
+    <a href="https://wa.me/5565981294974" aria-label="Falar com a Athena TI pelo WhatsApp" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-green-600 hover:bg-green-500 text-white rounded-full shadow-lg shadow-green-900/50 transition-all hover:scale-110 group">
         <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
     </a>
 
@@ -97,9 +103,19 @@
 
                 <div class="hidden md:block">
                     <button onclick="openModal()" class="bg-white/5 hover:bg-white/10 text-white px-5 py-2.5 rounded text-sm font-bold transition-all border border-white/10">
-                        Área do Cliente
+                        Fale conosco
                     </button>
                 </div>
+                <button id="menuToggle" type="button" class="md:hidden text-white p-2 rounded border border-slate-700" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden pb-5 space-y-1">
+                <a class="block py-3 text-slate-200" href="#sites">Sites & Web</a>
+                <a class="block py-3 text-slate-200" href="#catalogo">SaaS & Automação</a>
+                <a class="block py-3 text-slate-200" href="#custom">Dev Sob Medida</a>
+                <a class="block py-3 text-slate-200" href="#gestoros">GestorOS</a>
+                <button type="button" onclick="openModal()" class="block py-3 text-blue-300 font-bold">Fale conosco</button>
             </div>
         </div>
     </nav>
@@ -258,7 +274,7 @@
                         <h2 class="text-athena-blue font-bold tracking-wide uppercase text-sm mb-2">Desenvolvimento Sob Medida</h2>
                         <h3 class="text-3xl font-bold text-white mb-4">Não encontrou o que precisa? Nós criamos.</h3>
                         <p class="text-slate-400 mb-6 leading-relaxed">
-                            A Athena TI possui engenharia pronta para criar **Sistemas Web** ou **Softwares Internos** exclusivos para sua operação. Transformamos sua ideia em código de alta performance.
+                            A Athena TI possui engenharia pronta para criar <strong>Sistemas Web</strong> ou <strong>Softwares Internos</strong> exclusivos para sua operação. Transformamos sua ideia em código de alta performance.
                         </p>
                         <button onclick="openModal('SaaS Personalizado')" class="bg-white text-slate-900 px-6 py-3 rounded font-bold hover:bg-slate-200 transition-colors">
                             Iniciar Projeto Personalizado
@@ -336,7 +352,7 @@
     <section class="py-12 bg-slate-950 border-t border-slate-800/50 relative overflow-hidden group cursor-default">
         <div class="absolute right-0 top-0 w-64 h-64 bg-athena-blue/5 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
         
-        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8 opacity-40 group-hover:opacity-100 transition-opacity duration-500">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8 transition-opacity duration-500">
             <div class="md:w-3/4 text-left">
                 <h4 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] mb-2">Ecossistema Athena</h4>
                 <h3 class="text-lg font-bold text-white mb-2">Muito além do código.</h3>
@@ -374,7 +390,7 @@
                 <button onclick="openModal('Orçamento Geral')" class="bg-green-600 hover:bg-green-500 text-white px-8 py-4 rounded-lg font-bold text-lg flex items-center justify-center gap-2 transition-all hover:-translate-y-1 shadow-lg shadow-green-900/20">
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
                     Falar no WhatsApp
-                </a>
+                </button>
             </div>
             
             <div class="border-t border-slate-900 pt-8 text-xs text-slate-600">
@@ -390,33 +406,37 @@
             
             <div class="inline-block align-bottom bg-slate-900 rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg w-full border border-slate-700">
                 <div class="bg-slate-900 px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
-                    <h3 class="text-xl font-bold text-white mb-2">Solicitar Atendimento</h3>
+                    <h3 id="modal-title" class="text-xl font-bold text-white mb-2">Solicitar Atendimento</h3>
                     <p class="text-sm text-slate-400 mb-6">Diga-nos o que sua empresa precisa e vamos direto ao ponto.</p>
                     
                     <form id="formOrcamento" class="space-y-4">
                         <div>
-                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Seu Nome</label>
-                            <input type="text" id="nome" class="w-full bg-slate-800 border border-slate-700 rounded p-3 text-white focus:border-athena-blue outline-none" placeholder="Nome Completo">
+                            <label for="nome" class="block text-xs font-bold text-slate-400 uppercase mb-1">Seu Nome</label>
+                            <input type="text" id="nome" required autocomplete="name" class="w-full bg-slate-800 border border-slate-700 rounded p-3 text-white focus:border-athena-blue outline-none" placeholder="Nome Completo">
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">O que você precisa?</label>
+                            <label for="tipoProjeto" class="block text-xs font-bold text-slate-400 uppercase mb-1">O que você precisa?</label>
                             <select id="tipoProjeto" class="w-full bg-slate-800 border border-slate-700 rounded p-3 text-white focus:border-athena-blue outline-none">
                                 <option value="Site Institucional">Criação de Site Institucional</option>
                                 <option value="Landing Page">Criação de Landing Page</option>
                                 <option value="GestorOS">Testar Plataforma GestorOS</option>
                                 <option value="SaaS Personalizado">Desenvolvimento de Software (SaaS)</option>
                                 <option value="Chatbot">Automação de Chat/Bot</option>
+                                <option value="Motor Fiscal">Motor Fiscal SaaS</option>
+                                <option value="Dashboards">Dashboards B.I.</option>
+                                <option value="Integração API">Integrações API</option>
+                                <option value="Orçamento Geral">Orçamento Geral</option>
                                 <option value="Outro">Outra Solução</option>
                             </select>
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Mensagem (Opcional)</label>
+                            <label for="mensagem" class="block text-xs font-bold text-slate-400 uppercase mb-1">Mensagem (Opcional)</label>
                             <textarea id="mensagem" rows="2" class="w-full bg-slate-800 border border-slate-700 rounded p-3 text-white focus:border-athena-blue outline-none" placeholder="Ex: Preciso de um site para minha empresa..."></textarea>
                         </div>
                     </form>
                 </div>
                 <div class="bg-slate-800 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
-                    <button type="button" onclick="enviarWhatsApp()" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-green-600 text-base font-medium text-white hover:bg-green-700 sm:ml-3 sm:w-auto">
+                    <button type="submit" form="formOrcamento" class="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-green-600 text-base font-medium text-white hover:bg-green-700 sm:ml-3 sm:w-auto">
                         Chamar no WhatsApp
                     </button>
                     <button type="button" onclick="closeModal()" class="mt-3 w-full inline-flex justify-center rounded-md border border-slate-600 shadow-sm px-4 py-2 bg-transparent text-base font-medium text-slate-300 hover:text-white hover:bg-slate-700 sm:mt-0 sm:ml-3 sm:w-auto">
@@ -429,42 +449,64 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({ once: true, offset: 50 });
+        if (window.AOS) AOS.init({ once: true, offset: 50, disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches });
+
+        const modal = document.getElementById('modalOrcamento');
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        let previousFocus;
+
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+        }
+        menuToggle.addEventListener('click', () => {
+            const opening = mobileMenu.classList.toggle('hidden') === false;
+            menuToggle.setAttribute('aria-expanded', String(opening));
+            menuToggle.setAttribute('aria-label', opening ? 'Fechar menu' : 'Abrir menu');
+        });
+        mobileMenu.addEventListener('click', event => {
+            if (event.target.closest('a, button')) closeMenu();
+        });
 
         function openModal(interesse = 'Outro') {
-            document.getElementById('modalOrcamento').classList.remove('hidden');
+            previousFocus = document.activeElement;
+            closeMenu();
             const select = document.getElementById('tipoProjeto');
-            for (let i = 0; i < select.options.length; i++) {
-                if (select.options[i].value === interesse) {
-                    select.selectedIndex = i;
-                    break;
-                }
-            }
+            select.value = [...select.options].some(option => option.value === interesse) ? interesse : 'Outro';
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            document.getElementById('nome').focus();
         }
 
         function closeModal() {
-            document.getElementById('modalOrcamento').classList.add('hidden');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+            if (previousFocus) previousFocus.focus();
         }
 
-        function enviarWhatsApp() {
-            const nome = document.getElementById('nome').value;
-            const interesse = document.getElementById('tipoProjeto').value;
-            const mensagemExtra = document.getElementById('mensagem').value;
-            
-            // O DDD de Cuiabá já está aqui (65), só completar com o resto do número!
-            const telefone = "556598129-4974"; 
-
-            if (!nome) {
-                alert("Por favor, digite seu nome.");
-                return;
+        document.addEventListener('keydown', event => {
+            if (modal.classList.contains('hidden')) return;
+            if (event.key === 'Escape') closeModal();
+            if (event.key === 'Tab') {
+                const controls = [...modal.querySelectorAll('input, select, textarea, button')];
+                const first = controls[0], last = controls[controls.length - 1];
+                if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+                else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
             }
+        });
 
-            const texto = `Olá Athena TI! Me chamo *${nome}*.\nTenho interesse em: *${interesse}*.\n\n${mensagemExtra ? 'Obs: ' + mensagemExtra : ''}`;
-            const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
-
-            window.open(url, '_blank');
+        document.getElementById('formOrcamento').addEventListener('submit', event => {
+            event.preventDefault();
+            const nome = document.getElementById('nome').value.trim();
+            if (!nome) { document.getElementById('nome').focus(); return; }
+            const interesse = document.getElementById('tipoProjeto').value;
+            const mensagemExtra = document.getElementById('mensagem').value.trim();
+            const texto = `Olá Athena TI! Me chamo *${nome}*.\nTenho interesse em: *${interesse}*.${mensagemExtra ? '\n\nObs: ' + mensagemExtra : ''}`;
+            window.open(`https://wa.me/5565981294974?text=${encodeURIComponent(texto)}`, '_blank', 'noopener,noreferrer');
             closeModal();
-        }
+        });
     </script>
 </body>
 
